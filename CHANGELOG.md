@@ -1,5 +1,11 @@
 # @pgbeam/terraform
 
+## 0.6.2
+
+### Patch Changes
+
+- 0596b36: chore(deps): update dependencies to their latest versions
+
 ## 0.6.1
 
 ### Patch Changes
