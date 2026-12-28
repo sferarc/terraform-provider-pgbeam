@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/hashicorp/terraform-plugin-framework v1.19.0
 	github.com/hashicorp/terraform-plugin-go v0.31.0
-	go.pgbeam.com/sdk v0.8.4
+	go.pgbeam.com/sdk v0.8.5
 )
 
 require (
@@ -33,5 +33,6 @@ require (
 	google.golang.org/grpc v1.86.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
+
 
 exclude google.golang.org/grpc v1.84.0
